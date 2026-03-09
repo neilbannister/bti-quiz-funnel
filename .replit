@@ -1,0 +1,12 @@
+run = "npm run dev"
+entrypoint = "app/page.tsx"
+
+[nix]
+channel = "stable-23_11"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[env]
+NPM_CONFIG_PRODUCTION = "false"

@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
+    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f9f7f4;
+  color: #1b365d;
+}
+
+/* Custom color classes for tailwind */
+.bg-bti-dark {
+  background-color: #1b365d;
+}
+
+.text-bti-dark {
+  color: #1b365d;
+}
+
+.bg-bti-gold {
+  background-color: #c5a55a;
+}
+
+.text-bti-gold {
+  color: #c5a55a;
+}
+
+.bg-bti-gold-light {
+  background-color: #e8d4b8;
+}
+
+.border-bti-gold {
+  border-color: #c5a55a;
+}
+
+.text-archetype-visionary {
+  color: #c5a55a;
+}
+
+.text-archetype-healer {
+  color: #d4a0a0;
+}
+
+.text-archetype-freedom {
+  color: #2a7b88;
+}
+
+.text-archetype-wisdom {
+  color: #1b365d;
+}
+
+.text-archetype-spark {
+  color: #e8a838;
+}
+
+/* Smooth transitions */
+button,
+a {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.875rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+
+  body {
+    font-size: 1rem;
+  }
+}
